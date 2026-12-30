@@ -1,0 +1,28 @@
+# data and outputs are never committed: link to the sources in the README instead
+out/
+dl/
+tp/
+data/
+*.npy
+*.npz
+*.dat
+*.sgy
+*.segy
+*.flt
+*.hdf5
+*.h5
+*.zip
+*.csv
+# only the released models under weights/ are tracked
+*.pt
+!weights/*.pt
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+kaggle/_cells*.py
+.claude/
+data/
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.env

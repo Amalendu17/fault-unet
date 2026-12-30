@@ -1,0 +1,6 @@
+torch>=2.0
+numpy
+scipy
+matplotlib
+segyio      # only for load_f3.py
+h5py        # only for tools/convert_wu.py
